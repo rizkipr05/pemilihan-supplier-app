@@ -8,18 +8,18 @@ import '../models/criterion.dart';
 class ApiService {
   static String get baseUrl {
     if (kIsWeb) {
-      return 'http://localhost:8080/SPK-Pemilihan-supplier/api';
+      return 'http://localhost/Pemilihan-supplier-app/api';
     }
     
     // Check if we're running on Desktop (Linux, Windows, macOS)
     if (defaultTargetPlatform == TargetPlatform.linux ||
         defaultTargetPlatform == TargetPlatform.windows ||
         defaultTargetPlatform == TargetPlatform.macOS) {
-      return 'http://localhost:8080/SPK-Pemilihan-supplier/api';
+      return 'http://localhost/Pemilihan-supplier-app/api';
     }
 
     // Default to Android Emulator IP for Mobile
-    return 'http://localhost:8080/SPK-Pemilihan-supplier/api';
+    return 'http://localhost/Pemilihan-supplier-app/api';
   }
 
   static Future<List<Supplier>> getSuppliers() async {
